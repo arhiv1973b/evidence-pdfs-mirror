@@ -1,0 +1,18 @@
+{
+  "dossier_id": "M-754-26",
+  "tracking_number": "DS8003394783RR",
+  "acceptance_date": "01.12.2025",
+  "receipt_number": "17149121",
+  "applicant": "Maceret Alexei Artur",
+  "recipient": "AMBASADA USA, Republica Moldova",
+  "file_name": "portfolio_34p_gh.pdf",
+  "file_size_bytes": 6542963,
+  "file_size_mb": 6.24,
+  "pages": 34,
+  "geometry": "ISO A4 (595.28 x 841.89 pt), /Rotate=0",
+  "sha256": "48ce4da3186f560f94eac16a6dbe9e45e2a31b52d4e23ca5563c0022c0ceea0a",
+  "commit_sha": "8b0636280a2c64048b60499d4e90fc3807c07f07",
+  "mirror_raw_url": "https://raw.githubusercontent.com/arhiv1973b/evidence-pdfs-mirror/main/m-754-26/portfolio_34p_gh.pdf",
+  "mirror_viewer_url": "https://arhiv1973b.github.io/evidence-pdfs-mirror/m-754-26/viewer.html",
+  "verified_at": "2026-12-31"
+}
